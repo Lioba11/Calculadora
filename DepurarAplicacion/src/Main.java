@@ -13,7 +13,7 @@ public class Main {
 
         System.out.println("=== GESTOR DE NOTAS DEL MÓDULO ===");
 
-        // 1. Número de alumnos (entre 1 y 30)
+        // 1. Número de alumnos (entre 1 y 30) vamos a comentar
         int numAlumnos;
         do {
             System.out.print("¿Cuántos alumnos hay en clase (1-30)? ");
